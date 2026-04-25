@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Cafetería Rural El Mirador: página web personalizada con catálogo, filtros, reservas, modo claro y validación de formulario." />
+  <title>Cafetería Rural El Mirador</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a href="#inicio" class="brand">
+        <span class="brand__mark">CR</span>
+        <div>
+          <strong>Cafetería Rural El Mirador</strong>
+          <small>Café, postres y experiencias</small>
+        </div>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="mainNav">
+        <a href="#inicio">Inicio</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#estadisticas">Impacto</a>
+        <a href="#agenda">Agenda</a>
+        <a href="#contacto">Reservas</a>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Cambiar modo visual">Modo claro</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero__content">
+          <span class="badge">Semana 7 · Modificación, personalización y ajuste</span>
+          <h1>Una cafetería rural con catálogo digital, reservas y experiencias para compartir en comunidad.</h1>
+          <p>
+            Esta página fue personalizada para mostrar bebidas, alimentos, postres y eventos de una cafetería rural,
+            aplicando cambios en HTML, CSS y JavaScript sin dañar la estructura original.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#catalogo" class="btn btn--primary">Ver menú</a>
+            <a href="#contacto" class="btn btn--ghost">Hacer una reserva</a>
+          </div>
+
+          <ul class="hero__features">
+            <li>Menú digital organizado</li>
+            <li>Diseño responsive personalizado</li>
+            <li>Filtros, favoritos y reservas</li>
+          </ul>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero-card glass">
+            <h2>Panel rápido</h2>
+            <div class="hero-stats">
+              <article>
+                <strong id="statProducts">0</strong>
+                <span>Opciones</span>
+              </article>
+              <article>
+                <strong id="statCategories">0</strong>
+                <span>Categorías</span>
+              </article>
+              <article>
+                <strong id="statFavorites">0</strong>
+                <span>Favoritos</span>
+              </article>
+            </div>
+            <p>
+              El catálogo ahora está adaptado a una cafetería: permite buscar productos, filtrar categorías, guardar favoritos y revisar detalles.
+            </p>
+          </div>
+          <img src="img/hero-illustration.svg" alt="Ilustración de una vitrina digital rural" class="hero__image" />
+        </div>
+      </section>
+
+      <section class="section" id="catalogo">
+        <div class="section__header">
+          <div>
+            <span class="eyebrow">Menú interactivo</span>
+            <h2>Explora productos y experiencias</h2>
+            <p>Usa el buscador y los filtros para encontrar bebidas, alimentos, postres, eventos y servicios.</p>
+          </div>
+          <div class="search-panel glass">
+            <label for="searchInput" class="visually-hidden">Buscar iniciativas</label>
+            <input type="search" id="searchInput" placeholder="Buscar café, postres o eventos..." />
+            <select id="categoryFilter" aria-label="Filtrar por categoría">
+              <option value="all">Todas las categorías</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="chips" id="chipContainer"></div>
+        <div class="cards-grid" id="cardsGrid"></div>
+        <p class="empty-state hidden" id="emptyState">No se encontraron resultados. Cambia el filtro o escribe otra búsqueda.</p>
+      </section>
+
+      <section class="section section--accent" id="estadisticas">
+        <div class="section__header">
+          <div>
+            <span class="eyebrow">Indicadores de la cafetería</span>
+            <h2>Datos rápidos del servicio</h2>
+            <p>Estos indicadores muestran datos importantes del negocio de forma clara y fácil de leer.</p>
+          </div>
+        </div>
+
+        <div class="metrics-grid">
+          <article class="metric glass">
+            <span>Mesas disponibles</span>
+            <strong data-counter="18">0</strong>
+            <p>Dato útil para mostrar la capacidad de atención de la cafetería.</p>
+          </article>
+          <article class="metric glass">
+            <span>Productos del menú</span>
+            <strong data-counter="24">0</strong>
+            <p>Muestra la variedad de productos disponibles para los visitantes.</p>
+          </article>
+          <article class="metric glass">
+            <span>Reservas simuladas</span>
+            <strong data-counter="86">0</strong>
+            <p>Ayuda a dar sensación de funcionamiento real dentro de la página.</p>
+          </article>
+          <article class="metric glass">
+            <span>Atención diaria</span>
+            <strong data-counter="7">0</strong>
+            <p>La cafetería cuenta con atención durante la semana y una agenda actualizada.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="agenda">
+        <div class="section__header">
+          <div>
+            <span class="eyebrow">Agenda de la cafetería</span>
+            <h2>Próximas actividades</h2>
+            <p>Cronograma personalizado con actividades reales que podría promocionar una cafetería.</p>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline__item">
+            <span class="timeline__date">03 May</span>
+            <div>
+              <h3>Cata de café de origen</h3>
+              <p>Actividad para conocer aromas, sabores y formas básicas de preparar café campesino.</p>
+            </div>
+          </article>
+          <article class="timeline__item">
+            <span class="timeline__date">10 May</span>
+            <div>
+              <h3>Taller de postres caseros</h3>
+              <p>Espacio para presentar recetas sencillas y nuevos productos de la vitrina dulce.</p>
+            </div>
+          </article>
+          <article class="timeline__item">
+            <span class="timeline__date">17 May</span>
+            <div>
+              <h3>Noche acústica en la terraza</h3>
+              <p>Encuentro cultural para compartir música, café y productos locales con visitantes.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section docs-section" id="docs">
+        <div class="section__header">
+          <div>
+            <span class="eyebrow">Guía incluida</span>
+            <h2>Qué se personalizó</h2>
+            <p>La página conserva su estructura base, pero fue adaptada a un caso más concreto de cafetería rural.</p>
+          </div>
+        </div>
+
+        <div class="docs-grid">
+          <article class="doc-card glass">
+            <h3>Contenido adaptado</h3>
+            <p>Se cambiaron textos, nombres de secciones, agenda y enfoque general del sitio.</p>
+          </article>
+          <article class="doc-card glass">
+            <h3>Estilos personalizados</h3>
+            <p>Se ajustó la paleta visual, la tipografía y el botón de modo claro/oscuro.</p>
+          </article>
+          <article class="doc-card glass">
+            <h3>JavaScript mejorado</h3>
+            <p>Se agregaron favoritos con localStorage y validación más acorde a reservas.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contacto">
+        <div class="contact-layout">
+          <div>
+            <span class="eyebrow">Reservas y contacto</span>
+            <h2>Formulario para reservar o pedir información</h2>
+            <p>
+              Esta sección permite simular una reserva o solicitud de información, usando validaciones en JavaScript y mensajes claros para el usuario.
+            </p>
+            <ul class="contact-points">
+              <li>Valida nombre, correo, teléfono, tipo de solicitud y fecha.</li>
+              <li>Muestra errores y confirmación de envío.</li>
+              <li>El formulario queda más relacionado con una cafetería real.</li>
+            </ul>
+          </div>
+
+          <form class="contact-form glass" id="contactForm" novalidate>
+            <div class="form-row">
+              <label for="name">Nombre completo</label>
+              <input type="text" id="name" name="name" placeholder="Escribe tu nombre" />
+              <small class="error" id="errorName"></small>
+            </div>
+
+            <div class="form-row">
+              <label for="email">Correo electrónico</label>
+              <input type="email" id="email" name="email" placeholder="nombre@correo.com" />
+              <small class="error" id="errorEmail"></small>
+            </div>
+
+            <div class="form-row two-columns">
+              <div>
+                <label for="phone">Teléfono</label>
+                <input type="tel" id="phone" name="phone" placeholder="3001234567" />
+                <small class="error" id="errorPhone"></small>
+              </div>
+              <div>
+                <label for="interest">Tipo de solicitud</label>
+                <select id="interest" name="interest">
+                  <option value="">Selecciona una opción</option>
+                  <option value="bebidas">Bebidas</option>
+                  <option value="alimentos">Alimentos</option>
+                  <option value="postres">Postres</option>
+                  <option value="eventos">Eventos</option>
+                  <option value="servicios">Reservas o servicios</option>
+                </select>
+                <small class="error" id="errorInterest"></small>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <label for="date">Fecha sugerida</label>
+              <input type="date" id="date" name="date" />
+              <small class="error" id="errorDate"></small>
+            </div>
+
+            <div class="form-row">
+              <label for="message">Mensaje</label>
+              <textarea id="message" name="message" rows="4" placeholder="Cuéntanos si deseas reservar, preguntar por el menú o separar una actividad"></textarea>
+              <small class="error" id="errorMessage"></small>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">Enviar reserva</button>
+            <p class="form-success hidden" id="formSuccess">Solicitud enviada correctamente. Revisa la consola para ver los datos simulados.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <strong>Cafetería Rural El Mirador</strong>
+        <p>Proyecto personalizado para práctica de HTML, CSS, JavaScript y portafolio estudiantil.</p>
+      </div>
+      <div>
+        <span>Archivos incluidos</span>
+        <p>index.html · styles.css · app.js · catalog.js · README · guía técnica</p>
+      </div>
+      <div>
+        <span>Mejoras aplicadas</span>
+        <p>Nuevo enfoque, más tarjetas, favoritos, modo claro y formulario de reservas.</p>
+      </div>
+    </footer>
+  </div>
+
+  <dialog class="modal" id="detailModal">
+    <button class="modal__close" id="closeModal" aria-label="Cerrar detalle">×</button>
+    <div class="modal__content" id="modalContent"></div>
+  </dialog>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
